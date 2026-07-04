@@ -1,0 +1,155 @@
+.chat-head {
+    display: flex;
+    align-items: center;
+    padding: 18px 29px;
+    border-bottom: 1px solid #efeaea;
+    gap: 13px;
+    box-shadow: 1px 2px 4px 5px #f4f4f4;
+
+}
+
+.chat-online {
+    position: absolute;
+    top: 68px;
+    left: 371px;
+}
+
+.chat-left img {
+    width: 42px;
+    border-radius: 50%;
+    margin-top: 16px;
+}
+
+.chat-window {
+    width: 100%;
+}
+
+
+
+/* Chat Body */
+
+.chat-body {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #eff6ff;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: 100%;
+}
+
+/* Common */
+
+.message {
+    display: flex;
+    width: 100%;
+}
+
+/* Receiver */
+
+.received {
+    justify-content: flex-start;
+}
+
+/* Sender */
+
+.sent {
+    justify-content: flex-end;
+}
+
+/* Bubble */
+
+.bubble {
+    max-width: 65%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .15);
+}
+
+/* Receiver Bubble */
+
+.received .bubble {
+    background: #ffffff;
+    border-top-left-radius: 4px;
+}
+
+/* Sender Bubble */
+
+.sent .bubble {
+    background: #d9fdd3;
+    border-top-right-radius: 4px;
+}
+
+/* Text */
+
+.bubble p {
+    margin: 0;
+    font-size: 15px;
+    color: #111;
+    line-height: 1.5;
+}
+
+/* Time */
+
+.bubble span {
+    align-self: flex-end;
+    font-size: 11px;
+    color: #667781;
+    margin-top: 6px;
+}
+
+/* Scrollbar */
+
+.chat-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-body::-webkit-scrollbar-thumb {
+    background: #bdbdbd;
+    border-radius: 10px;
+}
+
+.chat-input {
+    display: flex;
+    align-items: center;
+
+}
+
+.chat-input input {
+    font-size: 20px;
+    padding: 21px 17px;
+    border: none;
+    outline: none;
+    width: 100%;
+
+}
+
+.chat-input button {
+    border: none;
+    font-size: 19px;
+    padding: 21px 21px;
+    background: #d9fdd3;
+    width: 131px;
+}
+
+.arrow {
+    font-size: 18px;
+}
+
+.emoji-btn {
+    border: none;
+    background: transparent;
+    font-size: 24px;
+    cursor: pointer;
+    color: #555;
+}
+
+.emoji-picker {
+    position: absolute;
+    top: 400px;
+    z-index: 1000;
+}
